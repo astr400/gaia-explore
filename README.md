@@ -37,6 +37,18 @@ Video generation prompt (render / assemble): [`plan/video_gen.md`](plan/video_ge
 
 Visual contract: [`SCENE.md`](SCENE.md). Spoken order: [`narration/plan.md`](narration/plan.md). Draft clock: [`narration/script.md`](narration/script.md) (seven scenes).
 
+## Render video
+
+```bash
+uv run check-clock
+uv run preview parent          # Scene 1 smoke
+uv run preview all
+uv run narrate && uv run assemble-spoken
+# → media/narration/spoken.mp4
+```
+
+Checklist: [`scenes/plan.md`](scenes/plan.md). Gen prompt: [`plan/video_gen.md`](plan/video_gen.md).
+
 ## Out of scope
 
-Course-reader PDF (`gaia-data-science/writeup/`), wholesale Gaia downloads, Manim/TTS render (deferred).
+Course-reader PDF (`gaia-data-science/writeup/`), wholesale Gaia downloads.

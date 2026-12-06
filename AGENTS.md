@@ -33,6 +33,9 @@ This repository is **gaia-explore**: a **sidecar** for slider-driven Gaia explor
 | Filters | `src/gaia_explore/filters.py` | Slider → cut wrap | New selection physics |
 | Coords / math | `src/gaia_explore/coords.py` | \(M_G\), Galactic XYZ | Plot essays |
 | Beats | `src/gaia_explore/beats.py` | Append / export script blocks | TTS |
+| Clock | `src/gaia_explore/clock.py` | Beat IDs / times / SRT | Pedagogy |
+| Render | `src/gaia_explore/render.py` | preview / assemble-spoken | Dash UI |
+| Scenes | `scenes/*.py` | Manim picture beats | Science claims |
 | Data | `src/gaia_explore/data.py` | Load POC parquet | Wholesale Gaia fetch |
 
 ## Locks
@@ -41,6 +44,9 @@ This repository is **gaia-explore**: a **sidecar** for slider-driven Gaia explor
 - Do **not** modify `astro-manim` or `astro-study` unless the human asks.
 - Cut semantics mirror `gaia_common.cmd_filters` — do not invent mass/radius sliders.
 
-## Deferred
+## Render pipeline
 
-Manim scenes, TTS, and `assemble-spoken` stay named here and are not in MVP.
+- `uv run check-clock` — script timestamps ↔ `gaia_explore.clock`
+- `uv run preview [parent|all|spoken]` — low-quality manimgl; `--clock` for holds
+- `uv run narrate` / `uv run assemble-spoken` — TTS + viewer cut
+- Scene map: [`scenes/plan.md`](scenes/plan.md)

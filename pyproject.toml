@@ -1,7 +1,7 @@
 [project]
 name = "gaia-explore"
 version = "0.1.0"
-description = "Slider-driven Gaia CMD + 3D explorer that authors video-script beats."
+description = "Slider-driven Gaia CMD + 3D explorer that authors and renders video-script beats."
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
@@ -11,16 +11,23 @@ dependencies = [
     "numpy>=2.0",
     "pandas>=2.2",
     "pyarrow>=17.0",
+    "edge-tts>=7.0",
+    "manimgl==1.7.2",
+    "setuptools>=70,<81",
 ]
 
 [project.scripts]
 dash = "gaia_explore.app:main"
 export-script = "gaia_explore.beats:export_cli"
+check-clock = "gaia_explore.clock:main"
+preview = "gaia_explore.render:preview"
+render-hq = "gaia_explore.render:render_hq"
+narrate = "gaia_explore.narrate:main"
+assemble-spoken = "gaia_explore.render:assemble_spoken"
 
 [build-system]
 requires = ["hatchling"]
 build-backend = "hatchling.build"
-
 
 [tool.uv.sources]
 gaia-common = { path = "../gaia-data-science/common/python", editable = true }
