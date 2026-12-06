@@ -1,6 +1,6 @@
 # Agent notes
 
-Human setup: [`README.md`](README.md). Do not add always-on `.cursor/rules`.
+Human setup: [`README.md`](README.md). Multiscale video prompt: [`plan/gaia_multiscale_video.md`](plan/gaia_multiscale_video.md). Visual contract: [`SCENE.md`](SCENE.md). Do not add always-on `.cursor/rules`.
 
 This repository is **gaia-explore**: a **sidecar** for slider-driven Gaia exploration that authors a **video script**. It is not the course reader.
 
@@ -9,6 +9,7 @@ This repository is **gaia-explore**: a **sidecar** for slider-driven Gaia explor
 - Audience: analysts drafting spoken beats that walk selection + mathematics on a Gaia DR4 sample.
 - Live surface: Plotly Dash (`uv run dash`) — CMD density, Galactic XYZ, selection sliders, beat recorder.
 - Spoken product: [`narration/script.md`](narration/script.md) (astro-manim-shaped: timestamp, subtitle, visual action, narration).
+- Pedagogy: ISM-style multiscale overview → zooms → legend → unknowns ([`plan/gaia_multiscale_video.md`](plan/gaia_multiscale_video.md)).
 
 ## Environment
 
@@ -22,6 +23,8 @@ This repository is **gaia-explore**: a **sidecar** for slider-driven Gaia explor
 | --- | --- | --- | --- |
 | This file | `AGENTS.md` | Map, env, locks | Pedagogy essays |
 | Human setup | `README.md` | Install, cache, CLI | Course chapters |
+| Multiscale prompt | `plan/gaia_multiscale_video.md` | Agent prompt; ISM panel pedagogy; public repo pointers | Cut code; Manim scenes |
+| Visual contract | `SCENE.md` | Anchor equation, colors, beat list | Narration prose |
 | Spoken order | `narration/plan.md` | Beat list | Cut semantics |
 | Completeness | `narration/rubric.md` | What each beat must show | TAP recipes |
 | Spoken clock | `narration/script.md` | Timestamps, visual action, narration | Manim scenes (deferred) |
