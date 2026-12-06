@@ -33,6 +33,8 @@ uv run export-script --list   # print recorded beat count / last block
 
 Agent prompt (overview → zoom panels → legend → unknowns): [`plan/gaia_multiscale_video.md`](plan/gaia_multiscale_video.md).
 
+Video generation prompt (render / assemble): [`plan/video_gen.md`](plan/video_gen.md).
+
 Visual contract: [`SCENE.md`](SCENE.md). Spoken order: [`narration/plan.md`](narration/plan.md). Draft clock: [`narration/script.md`](narration/script.md) (seven scenes).
 
 ## Out of scope

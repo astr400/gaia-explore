@@ -24,6 +24,7 @@ This repository is **gaia-explore**: a **sidecar** for slider-driven Gaia explor
 | This file | `AGENTS.md` | Map, env, locks | Pedagogy essays |
 | Human setup | `README.md` | Install, cache, CLI | Course chapters |
 | Multiscale prompt | `plan/gaia_multiscale_video.md` | Agent prompt; ISM panel pedagogy; public repo pointers | Cut code; Manim scenes |
+| Video gen prompt | `plan/video_gen.md` | Render/assemble instructions from frozen script | Pedagogy rewrite; science claims |
 | Visual contract | `SCENE.md` | Anchor equation, colors, beat list | Narration prose |
 | Spoken order | `narration/plan.md` | Beat list | Cut semantics |
 | Completeness | `narration/rubric.md` | What each beat must show | TAP recipes |
