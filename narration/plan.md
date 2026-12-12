@@ -1,8 +1,8 @@
 # Narration — plan
 
-Spoken order for the **ISM-style multiscale** arc. Clock draft: [`script.md`](script.md). Checks: [`rubric.md`](rubric.md). Visual contract: [`../SCENE.md`](../SCENE.md). Agent prompt: [`../plan/gaia_multiscale_video.md`](../plan/gaia_multiscale_video.md).
+Spoken order for the **ISM-style multiscale** arc. Clock draft: [`script.md`](script.md). Checks: [`rubric.md`](rubric.md). Visual contract: [`../SCENE.md`](../SCENE.md). Pack authoring: [`../plan/gaia_multiscale_video.md`](../plan/gaia_multiscale_video.md). Handoff: [`../plan/upload_pack.md`](../plan/upload_pack.md).
 
-Data: gaia-data-science POC parent (`01-poc-hr-diagram`). Explorer: `uv run dash`. Structure model: https://github.com/astr400/astro-manim. Content: https://github.com/astr400/gaia-data-science.
+Data: gaia-data-science POC parent (`01-poc-hr-diagram`). Explorer: `uv run dash` (find visually interesting controls). Structure model: https://github.com/astr400/astro-manim. Content: https://github.com/astr400/gaia-data-science.
 
 | Spoken Scene | Panel | Dataset lever | Mathematics / claim |
 | --- | --- | --- | --- |
@@ -14,6 +14,6 @@ Data: gaia-data-science POC parent (`01-poc-hr-diagram`). Explorer: `uv run dash
 | 6. Legend and simplifications | Legend | on-screen legend of axes, cuts, biases | inverse-parallax, RUWE ≠ \(q\), no wholesale catalogue |
 | 7. Open questions | Unknowns | coda / deferred list | three labeled “I’m not sure” / “nobody is sure” |
 
-Target spoken length ~5–7 minutes. Timestamps in `script.md` are placeholders until a Manim clock exists; keep them internally consistent.
+Target spoken length ~5–7 minutes. Timestamps in `script.md` stay internally consistent until the external video agent locks a clock.
 
-Deferred: Manim scenes, TTS, assemble-spoken (see astro-manim for that pipeline).
+Movie render happens **outside** this repo: upload the pack in [`../plan/upload_pack.md`](../plan/upload_pack.md) to a video-generation agent ([`../plan/video_gen.md`](../plan/video_gen.md)).

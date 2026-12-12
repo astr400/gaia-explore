@@ -1,21 +1,22 @@
 # Video generation — Gaia multiscale (ISM-style)
 
-You are generating a ~5–7 minute educational video. Do not invent a new story.
-Follow the frozen spoken clock and visual contract in the public repos.
+You are an **external** video-generation agent. You have been given an **upload pack** curated by gaia-explore (docs + explorer-recorded control/beat snapshots). Produce a ~5–7 minute educational video from that pack. Do not invent a new story.
 
-Pedagogy SSOT: [`gaia_multiscale_video.md`](gaia_multiscale_video.md). Spoken clock: [`../narration/script.md`](../narration/script.md). Visual contract: [`../SCENE.md`](../SCENE.md).
+Pack checklist: [`upload_pack.md`](upload_pack.md). Pedagogy SSOT: [`gaia_multiscale_video.md`](gaia_multiscale_video.md). Spoken clock: [`../narration/script.md`](../narration/script.md). Visual contract: [`../SCENE.md`](../SCENE.md).
 
 ## Read first (in order)
 
-1. https://github.com/astr400/gaia-explore/blob/main/narration/script.md
-2. https://github.com/astr400/gaia-explore/blob/main/narration/plan.md
-3. https://github.com/astr400/gaia-explore/blob/main/narration/rubric.md
-4. https://github.com/astr400/gaia-explore/blob/main/SCENE.md
-5. https://github.com/astr400/gaia-explore/blob/main/plan/gaia_multiscale_video.md
-6. Pipeline model (structure only): https://github.com/astr400/astro-manim
-   — `narration/script.md` beat shape, `SCENE.md` colors/anchor, `preview` / `narrate` / `assemble-spoken` idea
+1. The uploaded `narration/script.md` (frozen spoken clock + recorded cuts)
+2. `narration/plan.md`
+3. `narration/rubric.md`
+4. `SCENE.md`
+5. `plan/gaia_multiscale_video.md`
+6. Structure model (beat shape only): https://github.com/astr400/astro-manim
+   — Timestamp → On-Screen Subtitle → Visual Action → Narration; one Narration line per visual transform
 7. Science claims only from: https://github.com/astr400/gaia-data-science
    — Part I writeup chapters + Sample Card numbers; do not edit that repo
+
+If the pack includes a POC cache pointer, use that sample for any data-backed frames. Do **not** download wholesale Gaia tables.
 
 ## Goal
 
@@ -24,6 +25,8 @@ Produce a viewer cut that walks:
 overview → distance/M_G → S/N zoom → volume zoom → dust/photometry → legend/simplifications → open questions
 
 Each beat must keep: Timestamp → On-Screen Subtitle → Visual Action → Narration (one narration line per visual transform).
+
+Re-enact cut values, \(N\), and camera/scale notes recorded in `script.md` Visual Action lines — those are the visually interesting controls discovered in the Dash explorer.
 
 ## Visual rules (from SCENE.md)
 
@@ -54,10 +57,12 @@ Each beat must keep: Timestamp → On-Screen Subtitle → Visual Action → Narr
 
 ## Deliverables
 
-1. Scene files or equivalent renders for spoken order 1→7
+1. Scene renders (or equivalent) for spoken order 1→7
 2. Burned-in short On-Screen Subtitle (index) per beat; soft captions = Narration text
-3. Assembled spoken cut (video + audio + soft Narration track), modeled on astro-manim `assemble-spoken`
-4. A one-page render checklist mapping each script beat → scene file → timestamp
+3. Assembled spoken cut (video + audio + soft Narration track)
+4. A one-page checklist mapping each script beat → render asset → timestamp
+
+Do **not** require or invoke gaia-explore local CLIs (`preview`, `narrate`, `assemble-spoken`). Rendering is your responsibility outside that repo.
 
 ## Do not
 
@@ -65,7 +70,8 @@ Each beat must keep: Timestamp → On-Screen Subtitle → Visual Action → Narr
 - Edit gaia-data-science writeup PDF / chapters unless asked
 - Change narration science claims without citing a gaia-data-science path
 - Skip legend or open-question scenes
+- Treat archival `scenes/*.py` inside gaia-explore as required inputs
 
 ## First action
 
-Read gaia-explore `narration/script.md` and implement Scene 1 only as a smoke render; then proceed 2→7 without reordering.
+Read the uploaded `narration/script.md` and implement Scene 1 only as a smoke render; then proceed 2→7 without reordering.

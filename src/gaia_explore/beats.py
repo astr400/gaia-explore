@@ -38,12 +38,12 @@ def format_block(snap: BeatSnapshot, *, scene_index: int, clock_start: str = "TB
     )
     cuts = ", ".join(f"{k}={v}" for k, v in snap.state.as_dict().items())
     return f"""## Scene {scene_index}: {snap.title}
-**Scene Duration:** {clock_start} (placeholder until Manim clock)
+**Scene Duration:** {clock_start} (placeholder until external video clock)
 
 ### Subtitle 01
 * **Timestamp:** `{clock_start}`
 * **On-Screen Subtitle:** "{snap.title}"
-* **Visual Action (Dash / later Manim):**
+* **Visual Action (Dash / external video agent):**
   * CMD density + Galactic XYZ at scale={snap.scale:.2f}, {eye_s}.
   * Cuts: `{cuts}`.
   * N = {snap.n_stars:,}. Gloss: {gloss(snap.state)}.
@@ -59,9 +59,10 @@ def append_beat(snap: BeatSnapshot) -> Path:
     if not existing.strip():
         existing = (
             "# Gaia explore — spoken clock (draft)\n\n"
-            "Beats recorded from the Dash explorer. Timestamps are placeholders "
-            "until a Manim clock exists. Shape mirrors astro-manim "
-            "`narration/script.md`.\n\n"
+            "Beats recorded from the Dash explorer (visually interesting controls). "
+            "Timestamps are placeholders until an external video agent locks a clock. "
+            "Shape mirrors astro-manim `narration/script.md`. "
+            "Upload pack: `plan/upload_pack.md`.\n\n"
         )
     idx = _next_scene_index(existing)
     block = format_block(snap, scene_index=idx)
@@ -76,7 +77,9 @@ def list_scenes() -> list[str]:
 
 
 def export_cli() -> None:
-    parser = argparse.ArgumentParser(description="Inspect recorded video-script beats")
+    parser = argparse.ArgumentParser(
+        description="Inspect recorded beats for the video-agent upload pack"
+    )
     parser.add_argument("--list", action="store_true", help="List scene titles")
     args = parser.parse_args()
     scenes = list_scenes()

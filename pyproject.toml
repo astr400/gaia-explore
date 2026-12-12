@@ -1,7 +1,7 @@
 [project]
 name = "gaia-explore"
 version = "0.1.0"
-description = "Slider-driven Gaia CMD + 3D explorer that authors and renders video-script beats."
+description = "Curated Gaia CMD + 3D explorer and upload-pack curator for an external video agent."
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [

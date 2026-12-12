@@ -1,6 +1,8 @@
-# Scenes — render checklist
+# Scenes — archival (out of product scope)
 
-Spoken order matches [`../narration/script.md`](../narration/script.md). Prompt: [`../plan/video_gen.md`](../plan/video_gen.md).
+**Not part of the product surface.** gaia-explore curates an [upload pack](../plan/upload_pack.md) for an **external** video agent; do not use this checklist as the path to a viewer cut. Prefer [`../plan/video_gen.md`](../plan/video_gen.md).
+
+Spoken order still matches [`../narration/script.md`](../narration/script.md). Local Manim sources below may remain for experiments.
 
 | Beat | Clip | Scene file | Class | Timestamp |
 | --- | --- | --- | --- | --- |
@@ -11,12 +13,3 @@ Spoken order matches [`../narration/script.md`](../narration/script.md). Prompt:
 | s5.01 | dust | `dust.py` | `DustColour` | 03:20–04:10 |
 | s6.01 | legend | `legend.py` | `Legend` | 04:10–05:10 |
 | s7.01–03 | questions | `questions.py` | `OpenQuestions` | 05:10–06:30 |
-
-```bash
-uv run check-clock
-uv run preview parent          # Scene 1 smoke
-uv run preview all
-uv run preview --clock spoken  # clocked holds
-uv run narrate
-uv run assemble-spoken         # → media/narration/spoken.mp4
-```

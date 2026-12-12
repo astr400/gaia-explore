@@ -1,6 +1,6 @@
 # Scene contract
 
-Owner of what the viewer sees. Pedagogy prompt: [`plan/gaia_multiscale_video.md`](plan/gaia_multiscale_video.md). Spoken clock: [`narration/script.md`](narration/script.md). Physics and sample claims stay in https://github.com/astr400/gaia-data-science (read-only from here).
+Owner of what the viewer sees. Pedagogy prompt: [`plan/gaia_multiscale_video.md`](plan/gaia_multiscale_video.md). Spoken clock: [`narration/script.md`](narration/script.md). Upload pack: [`plan/upload_pack.md`](plan/upload_pack.md). Physics and sample claims stay in https://github.com/astr400/gaia-data-science (read-only from here).
 
 ## Anchor
 
@@ -10,11 +10,11 @@ Keep the target identity
 M_G = G + 5\log_{10}(\varpi_{\mathrm{mas}}) - 10
 \]
 
-at the top right, at ~50% opacity, from the first content scene through the legend. The live Dash math strip may carry the same line at full opacity during exploration; future Manim scenes should match this corner placement.
+at the top right, at ~50% opacity, from the first content scene through the legend. The live Dash math strip may carry the same line at full opacity during exploration; the external video agent should match this corner placement.
 
 ## Colors
 
-One meaning per color for the whole sequence (Dash annotations and future Manim):
+One meaning per color for the whole sequence (Dash annotations and the external video cut):
 
 | Terms | Color |
 | --- | --- |
@@ -25,10 +25,10 @@ One meaning per color for the whole sequence (Dash annotations and future Manim)
 
 A cut that removes stars should not invent a new stellar class on screen — show \(N\) falling and the density thinning.
 
-## Dash vs Manim
+## Explorer vs video agent
 
-- **Now:** Plotly Dash (`uv run dash`) owns interactive CMD + Galactic XYZ rotate/scale; beat recorder appends to `narration/script.md`.
-- **Later:** Manim scenes may re-enact the same seven panels; follow https://github.com/astr400/astro-manim for clock / caption / assemble discipline. Do not start Manim files until the human asks.
+- **Explorer:** Plotly Dash (`uv run dash`) owns interactive CMD + Galactic XYZ rotate/scale; use it to find visually interesting controls; beat recorder appends cut snapshots to `narration/script.md`.
+- **Video:** An **external** agent renders the seven panels from the upload pack ([`plan/upload_pack.md`](plan/upload_pack.md), instructions [`plan/video_gen.md`](plan/video_gen.md)). Follow https://github.com/astr400/astro-manim for clock / caption discipline only. In-repo Manim/TTS is archival, not the product path.
 
 ## Beat list (viewer order)
 
@@ -42,4 +42,4 @@ A cut that removes stars should not invent a new stellar class on screen — sho
 
 ## Delimiters
 
-Write parentheses and brackets plainly in future TeX scenes (avoid `\left`/`\right` pitfalls from manimgl labelled SVG).
+Write parentheses and brackets plainly in TeX-based scene tools (avoid `\left`/`\right` pitfalls from manimgl labelled SVG).

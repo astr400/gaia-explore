@@ -1,10 +1,12 @@
-# Prompt — Gaia multi-scale video (ISM-illustration model)
+# Prompt — Gaia multi-scale video pack (ISM-illustration model)
 
-Build a **detailed, structured educational video** about Gaia DR4 sampling and the HR / colour–magnitude diagram, using the same pedagogical pattern as an ISM phases illustration (Astro 400/700 PS4 style): start with a wide overview, then **zoom panels at successive scales**, annotate **numbers / equations / timescales**, mark **extreme simplifications**, and end with **honest unknowns**.
+Author a **detailed, structured prompt/script pack** for an educational video about Gaia DR4 sampling and the HR / colour–magnitude diagram, using the same pedagogical pattern as an ISM phases illustration (Astro 400/700 PS4 style): start with a wide overview, then **zoom panels at successive scales**, annotate **numbers / equations / timescales**, mark **extreme simplifications**, and end with **honest unknowns**.
+
+The pack is uploaded to an **external** video-generation agent. This repo explores curated data and curates prompts; it does **not** generate the movie.
 
 Do **not** invent a new pedagogy. Ground every scene in the public repos below. Prefer reading those trees over guessing.
 
-This file is the agent prompt SSOT for the multiscale video. Spoken ownership lives under [`../narration/`](../narration/); visual contract: [`../SCENE.md`](../SCENE.md).
+This file is the agent prompt SSOT for the multiscale pack. Spoken ownership lives under [`../narration/`](../narration/); visual contract: [`../SCENE.md`](../SCENE.md); handoff list: [`upload_pack.md`](upload_pack.md).
 
 ## Public source repos (read)
 
@@ -17,14 +19,15 @@ This file is the agent prompt SSOT for the multiscale video. Spoken ownership li
    - Absolute magnitude SSOT: \(M_G = G + 5\log_{10}(\varpi_{\mathrm{mas}}) - 10\)
 
 2. **https://github.com/astr400/gaia-explore** (this repo)  
-   Slider-driven CMD + Galactic XYZ explorer that **authors video-script beats**.  
+   Curated-data explorer + upload-pack curator (not a movie renderer).  
    Priority paths:
    - `narration/plan.md`, `narration/rubric.md`, `narration/script.md`
+   - `plan/upload_pack.md`, `plan/video_gen.md`
    - `src/gaia_explore/app.py`, `filters.py`, `coords.py`, `beats.py`
-   - Use the seven multiscale beats as the spoken spine; extend only with evidence from gaia-data-science chapters.
+   - Use the Dash explorer to find visually interesting controls; record them into `script.md`; use the seven multiscale beats as the spoken spine; extend only with evidence from gaia-data-science chapters.
 
 3. **https://github.com/astr400/astro-manim**  
-   **Video structure model** (spoken clock, not the polytrope physics itself).  
+   **Video structure model** (spoken clock shape, not the polytrope physics itself).  
    Priority paths:
    - `narration/script.md` — Timestamp → On-Screen Subtitle → Visual Action → Narration
    - `narration/plan.md`, `narration/rubric.md`, `SCENE.md`
@@ -51,16 +54,18 @@ Optional physics language (read-only if available): https://github.com/astr400/a
 | --- | --- |
 | `narration/plan.md` | Spoken scene order + which figure / slider / math each scene follows |
 | `narration/rubric.md` | What each scene **must show** and **must say** |
-| `narration/script.md` | Per-beat: Timestamp, On-Screen Subtitle, Visual Action, Narration |
+| `narration/script.md` | Per-beat: Timestamp, On-Screen Subtitle, Visual Action (incl. recorded cuts), Narration |
 | `SCENE.md` | Visual contract: corner anchor equation, color meanings, beat list |
-| This file | Agent prompt / multiscale pedagogy SSOT |
+| `plan/upload_pack.md` | What to upload to the external video agent |
+| `plan/video_gen.md` | Instructions for that external agent |
+| This file | Pack-authoring / multiscale pedagogy SSOT |
 
 Rules:
 - One idea per beat; one Narration sentence per Visual Action transform.
 - No TAP/ops jargon in narration (no “ADQL”, “TOP”, job status).
 - Selection honesty: representative `random_index` draw ≠ complete luminosity function; state Malmquist / volume / S/N bias when cuts change the CMD.
 - Never download wholesale Gaia tables; cite the cached POC / stated sample only.
-- Manim/TTS render may be deferred, but the **script must be clock-ready**.
+- Movie render happens **outside** this repo via the upload pack; the **script must be clock-ready**.
 
 ## Multi-scale video arc
 
@@ -100,7 +105,8 @@ Every zoom panel must carry at least one hard number or equation from the repos,
 3. Script format matches the astro-manim beat shape.
 4. Oversimplifications and open questions are first-class scenes, not footnotes.
 5. No wholesale Gaia download instructions; no course-reader PDF edits unless explicitly requested.
+6. Upload pack per `upload_pack.md` is enough for an external video agent (no in-repo render required).
 
 ## First action for agents
 
-Read `narration/{plan,rubric,script}.md` and `SCENE.md`, then gaia-data-science Part I chapters + dust notes, before rewriting prose.
+Read `narration/{plan,rubric,script}.md`, `SCENE.md`, and `plan/upload_pack.md`, then gaia-data-science Part I chapters + dust notes, before rewriting prose.
