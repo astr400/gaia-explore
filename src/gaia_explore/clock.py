@@ -1,4 +1,4 @@
-"""Machine mirror of narration/script.md."""
+"""Machine mirror of the active pack script.md (archival clock)."""
 
 from __future__ import annotations
 
@@ -7,8 +7,10 @@ import re
 from dataclasses import dataclass
 from pathlib import Path
 
+from gaia_explore.pack import script_path
+
 ROOT = Path(__file__).resolve().parents[2]
-SCRIPT = ROOT / "narration" / "script.md"
+SCRIPT = script_path()
 
 # Film end = last subtitle end in script.md (06:30 → 390 s).
 FILM_END = 390.0
@@ -34,7 +36,7 @@ def _clip_local(abs_start: float, abs_end: float, clip_origin: float) -> tuple[f
     return abs_start - clip_origin, abs_end - clip_origin
 
 
-# Absolute times match narration/script.md.
+# Absolute times match packs/<id>/script.md.
 BEATS: dict[str, Beat] = {
     "s1.01": Beat(
         "s1.01", 0, 50, "parent", 0, 50,

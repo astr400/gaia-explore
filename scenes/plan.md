@@ -1,8 +1,8 @@
 # Scenes — archival (out of product scope)
 
-**Not part of the product surface.** gaia-explore curates an [upload pack](../plan/upload_pack.md) for an **external** video agent; do not use this checklist as the path to a viewer cut. Prefer [`../plan/video_gen.md`](../plan/video_gen.md).
+**Not part of the product surface.** Video prompts live under [`packs/`](../packs/); upload a whole pack directory to an external agent. Prefer [`../packs/gaia_multiscale/video_gen.md`](../packs/gaia_multiscale/video_gen.md).
 
-Spoken order still matches [`../narration/script.md`](../narration/script.md). Local Manim sources below may remain for experiments.
+Spoken order matches [`../packs/gaia_multiscale/script.md`](../packs/gaia_multiscale/script.md). Local Manim sources below may remain for experiments.
 
 | Beat | Clip | Scene file | Class | Timestamp |
 | --- | --- | --- | --- | --- |
